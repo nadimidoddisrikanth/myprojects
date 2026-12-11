@@ -1,0 +1,23 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files and build folders
+*.o
+*.obj
+build/
+
+# Temp files created during atomic backup operations
+*.tmp
+*.tmp_copy
+*.restore_tmp
+
+# VS Code personal settings (leave tasks.json tracked)
+.vscode/*.user.json
+.vscode/.browse.c_cpp.db*
+
+# Backup runtime data (can be tracked or ignored as needed)
+# Uncomment below if you wish to reset logs/backups in git
+# backups/
+# backup_history.log

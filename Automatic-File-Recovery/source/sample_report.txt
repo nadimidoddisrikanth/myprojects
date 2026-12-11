@@ -1,0 +1,5 @@
+Original college report.
+Project Name: Automatic File Backup and Recovery System Using C
+Author: Second Year Computer Science Student
+Date: October 2026
+Description: This is a sample document created to test automatic file change detection and multi-version backups.

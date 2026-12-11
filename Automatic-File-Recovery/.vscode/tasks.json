@@ -1,0 +1,45 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Backup System (GCC)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-std=c11",
+                "-Wall",
+                "-Wextra",
+                "-O2",
+                "-Iinclude",
+                "src/main.c",
+                "src/config.c",
+                "src/backup.c",
+                "src/version_manager.c",
+                "src/recovery.c",
+                "src/logger.c",
+                "src/checksum.c",
+                "src/filesystem.c",
+                "src/utils.c",
+                "-o",
+                "backup_system.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "Compiles all modular C files using MinGW-w64 GCC into backup_system.exe"
+        },
+        {
+            "label": "Run Backup System",
+            "type": "shell",
+            "command": ".\\backup_system.exe",
+            "dependsOn": "Build Backup System (GCC)",
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

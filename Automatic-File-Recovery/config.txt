@@ -1,0 +1,10 @@
+# =====================================================================
+# Automatic File Backup and Recovery System - Configuration File
+# =====================================================================
+# Note: Use relative paths (e.g. source) or absolute paths (e.g. C:\Data)
+# Avoid trailing slashes. Paths with spaces do not require quotes.
+#
+
+source_dir = C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source
+backup_dir = C:\Users\SRIKANTH\OneDrive\Documents\OS_test_backups
+auto_interval_sec = 10

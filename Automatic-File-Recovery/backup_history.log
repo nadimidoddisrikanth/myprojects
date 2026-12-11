@@ -1,0 +1,48 @@
+[2026-10-09 18:16:42] [INFO   ] [INIT            ] [-] Automatic File Backup and Recovery System initialized
+[2026-10-09 18:16:42] [INFO   ] [CONFIG          ] [-] Loaded configuration: Source='source', Backup='backups', Interval=10s
+[2026-10-09 18:34:35] [INFO   ] [INIT            ] [-] Automatic File Backup and Recovery System initialized
+[2026-10-09 18:34:35] [INFO   ] [CONFIG          ] [-] Loaded configuration: Source='source', Backup='"C:\Users\SRIKANTH\OneDrive\Documents\test Os cbp"', Interval=10s
+[2026-10-09 18:36:41] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-09 18:36:41] [SUCCESS] [NEW_FILE        ] [test.txt] Created version 1 [Size: 29 bytes, SHA: 94b00670772e...]
+[2026-10-09 18:36:41] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 1, New: 1, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 09:33:51] [INFO   ] [INIT            ] [-] Automatic File Backup and Recovery System initialized
+[2026-10-11 09:33:51] [INFO   ] [CONFIG          ] [-] Loaded configuration: Source='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source', Backup='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_backups', Interval=10s
+[2026-10-11 09:37:23] [SUCCESS] [RESTORE         ] [test.txt] Restored version 1 to 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source\test.txt' (SHA-256 verified)
+[2026-10-11 09:38:01] [INFO   ] [INIT            ] [-] Application terminated normally by user
+[2026-10-11 17:49:20] [INFO   ] [INIT            ] [-] Automatic File Backup and Recovery System initialized
+[2026-10-11 17:49:20] [INFO   ] [CONFIG          ] [-] Loaded configuration: Source='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source', Backup='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_backups', Interval=10s
+[2026-10-11 17:50:09] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:50:09] [WARNING] [MISSING_DETECTED] [test.txt] Source file deleted or missing from source. Preserved 1 versions.
+[2026-10-11 17:50:09] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 1, Errors: 0
+[2026-10-11 17:51:12] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:51:12] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:51:23] [INFO   ] [BACKUP_END      ] [-] Periodic backup service stopped gracefully by user
+[2026-10-11 17:51:34] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:51:34] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:51:45] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:51:45] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:51:56] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:51:56] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:52:07] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:52:07] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:52:18] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:52:18] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:52:29] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:52:29] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:52:40] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:52:40] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:52:51] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-11 17:52:51] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-11 17:52:53] [INFO   ] [BACKUP_END      ] [-] Periodic backup service stopped gracefully by user
+[2026-10-11 17:54:06] [SUCCESS] [RESTORE         ] [test.txt] Restored version 1 to 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source\test.txt' (SHA-256 verified)
+[2026-10-11 17:58:09] [SUCCESS] [RESTORE         ] [test.txt] Restored version 1 to 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source\test.txt' (SHA-256 verified)
+[2026-10-13 15:20:44] [INFO   ] [INIT            ] [-] Automatic File Backup and Recovery System initialized
+[2026-10-13 15:20:44] [INFO   ] [CONFIG          ] [-] Loaded configuration: Source='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source', Backup='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_backups', Interval=10s
+[2026-10-13 15:27:50] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-13 15:27:50] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-13 15:28:07] [INFO   ] [BACKUP_START    ] [-] Starting backup scan for source 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source'
+[2026-10-13 15:28:07] [INFO   ] [BACKUP_END      ] [-] Backup scan completed. Scanned: 0, New: 0, Modified: 0, Skipped: 0, Missing: 0, Errors: 0
+[2026-10-13 15:28:12] [INFO   ] [BACKUP_END      ] [-] Periodic backup service stopped gracefully by user
+[2026-10-13 15:29:11] [SUCCESS] [RESTORE         ] [test.txt] Restored version 1 to 'C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source\test.txt' (SHA-256 verified)
+[2026-10-29 15:14:18] [INFO   ] [INIT            ] [-] Automatic File Backup and Recovery System initialized
+[2026-10-29 15:14:18] [INFO   ] [CONFIG          ] [-] Loaded configuration: Source='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_source', Backup='C:\Users\SRIKANTH\OneDrive\Documents\OS_test_backups', Interval=10s
