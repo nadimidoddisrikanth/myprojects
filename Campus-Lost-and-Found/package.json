@@ -1,0 +1,14 @@
+{
+  "name": "campus-lost-and-found-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campus Lost & Found Portal - Full Stack Solution",
+  "scripts": {
+    "dev": "npm run dev:all",
+    "dev:all": "node scripts/start-all.js",
+    "dev:backend": "cd backend && mvnw.cmd spring-boot:run",
+    "dev:frontend": "cd frontend && npm.cmd run dev",
+    "build": "cd frontend && npm.cmd run build",
+    "test": "cd backend && mvnw.cmd test"
+  }
+}

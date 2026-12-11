@@ -1,0 +1,42 @@
+### Campus Lost & Found Portal - REST Client API Tests
+### Click "Send Request" above any query to execute directly in VS Code
+
+@baseUrl = http://localhost:8080/api
+
+### 1. Health / Browse Items
+GET {{baseUrl}}/items?page=0&size=10
+Content-Type: application/json
+
+### 2. Login as Student (Srikanth Manohar)
+# @name studentLogin
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "student@vnrvjiet.in",
+  "password": "Password123!"
+}
+
+### 3. Save Auth Token
+@authToken = {{studentLogin.response.body.data.token}}
+
+### 4. Get Current User Profile (/auth/me)
+GET {{baseUrl}}/auth/me
+Authorization: Bearer {{authToken}}
+
+### 5. Get All Categories
+GET {{baseUrl}}/categories
+
+### 6. Get All Campus Locations
+GET {{baseUrl}}/locations
+
+### 7. Search Items (Keyword = "Laptop")
+GET {{baseUrl}}/items/search?query=Laptop
+
+### 8. Get Recent Notifications
+GET {{baseUrl}}/notifications/recent
+Authorization: Bearer {{authToken}}
+
+### 9. Get Unread Notification Count
+GET {{baseUrl}}/notifications/unread-count
+Authorization: Bearer {{authToken}}

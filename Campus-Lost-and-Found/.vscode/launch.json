@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug Spring Boot Application",
+      "request": "launch",
+      "mainClass": "com.campus.lostfound.CampusLostFoundApplication",
+      "projectName": "campus-lost-found",
+      "cwd": "${workspaceFolder}/backend"
+    },
+    {
+      "type": "msedge",
+      "name": "Launch Edge Browser (Frontend)",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/frontend"
+    },
+    {
+      "type": "chrome",
+      "name": "Launch Chrome Browser (Frontend)",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/frontend"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "🚀 Full Stack Debug (Spring Boot + Edge)",
+      "configurations": [
+        "Debug Spring Boot Application",
+        "Launch Edge Browser (Frontend)"
+      ]
+    }
+  ]
+}

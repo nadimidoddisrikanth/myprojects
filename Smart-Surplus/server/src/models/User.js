@@ -1,0 +1,52 @@
+const { DataTypes } = require('sequelize');
+const { getSequelize } = require('../config/database');
+
+const sequelize = getSequelize();
+
+const User = sequelize.define('User', {
+  id: {
+    type: DataTypes.INTEGER,
+    autoIncrement: true,
+    primaryKey: true,
+  },
+  name: {
+    type: DataTypes.STRING,
+    allowNull: false,
+    validate: {
+      notEmpty: true,
+      len: [2, 100],
+    },
+  },
+  email: {
+    type: DataTypes.STRING,
+    allowNull: false,
+    unique: true,
+    validate: {
+      isEmail: true,
+    },
+  },
+  password_hash: {
+    type: DataTypes.STRING,
+    allowNull: false,
+  },
+  phone: {
+    type: DataTypes.STRING,
+    allowNull: true,
+  },
+  role: {
+    type: DataTypes.ENUM('CUSTOMER', 'RESTAURANT', 'ORGANISATION', 'ADMIN'),
+    defaultValue: 'CUSTOMER',
+    allowNull: false,
+  },
+  status: {
+    type: DataTypes.ENUM('ACTIVE', 'SUSPENDED', 'PENDING'),
+    defaultValue: 'ACTIVE',
+    allowNull: false,
+  },
+}, {
+  tableName: 'users',
+  timestamps: true,
+  underscored: true,
+});
+
+module.exports = User;

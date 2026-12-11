@@ -1,0 +1,12 @@
+{
+  "name": "smart-surplus-root",
+  "version": "1.0.0",
+  "description": "Smart Surplus Food Management System - Monorepo Runner",
+  "scripts": {
+    "install:all": "npm.cmd --prefix server install && npm.cmd --prefix client install",
+    "seed": "npm.cmd --prefix server run seed",
+    "test:server": "npm.cmd --prefix server test",
+    "dev:server": "npm.cmd --prefix server run dev",
+    "dev:client": "npm.cmd --prefix client run dev"
+  }
+}
